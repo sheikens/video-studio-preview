@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organogram shorts</title>
+<style>
+  body{font-family:-apple-system,Helvetica,Arial,sans-serif;background:#f6f3ee;color:#222;margin:0;padding:28px 32px 60px;font-size:16px;line-height:1.45}
+  h1{font-size:28px;margin:0 0 4px}
+  .sub{color:#666;margin:0 0 26px}
+  .rij{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;position:relative}
+  .lijn{width:2px;height:26px;background:#b9ab96;margin:0 auto}
+  .breed{height:2px;background:#b9ab96;margin:0 6%}
+  .kaart{background:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 1px 4px rgba(0,0,0,.08);border-top:6px solid #999;min-width:220px;max-width:330px;flex:1}
+  .kaart h2{font-size:19px;margin:0 0 2px}
+  .kaart .wie{font-size:14px;color:#777;margin-bottom:8px}
+  .kaart ul{margin:0;padding-left:18px}
+  .kaart li{margin:3px 0}
+  .phuong{border-color:#d4a017;max-width:460px;background:#fffbea}
+  .hoofd{border-color:#7a4b2a;max-width:560px}
+  .prod{border-color:#2f6f8f}
+  .rd{border-color:#6b8e23}
+  .keur{border-color:#b03a2e}
+  .astra{border-color:#7b5ea7}
+  .agent{min-width:180px;max-width:240px;font-size:15px}
+  .agent h2{font-size:17px}
+  .tool{border-color:#555;background:#f0f0f0}
+  .blok{margin-top:34px}
+  .blok h3{font-size:20px;margin:0 0 4px;text-align:center}
+  .blok .uitleg{text-align:center;color:#666;margin:0 auto 12px;max-width:760px;font-size:15px}
+  .tag{display:inline-block;font-size:14px;padding:1px 8px;border-radius:9px;background:#eee;color:#555;margin-left:4px}
+  .tag.rood{background:#f6dcd8;color:#8a2a20}
+  .pauze{opacity:.55}
+  .noot{max-width:900px;margin:34px auto 0;background:#fff;border-radius:12px;padding:16px 20px}
+  .noot h3{margin:0 0 8px}
+  .stroom{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:stretch;max-width:1100px;margin:0 auto}
+  .stap{background:#fff;border-radius:10px;padding:8px 12px;box-shadow:0 1px 3px rgba(0,0,0,.07);font-size:15px;min-width:120px;text-align:center}
+  .stap b{display:block;font-size:15px}
+  .stap span{color:#777;font-size:14px}
+  .pijl{align-self:center;color:#b9ab96;font-size:20px}
+  .legenda{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;font-size:14px;color:#555;margin:0 0 22px}
+  .legenda i{display:inline-block;width:14px;height:6px;border-radius:2px;margin-right:5px;vertical-align:middle}
+  @media (max-width:600px){body{padding:20px 16px 40px}.kaart,.agent{max-width:none;min-width:0}}
+</style>
+</head>
+<body>
+<h1>Organogram shorts</h1>
+<p class="sub">Moonshots Explained, "What is ...?" shorts. Stand 19 december 2026, na de UBO-short (v1 tot v14b). Wie doet wat, en wie keurt wie.</p>
+
+<div class="legenda">
+  <span><i style="background:#d4a017"></i>beslissers</span>
+  <span><i style="background:#7a4b2a"></i>sturing</span>
+  <span><i style="background:#2f6f8f"></i>makers</span>
+  <span><i style="background:#b03a2e"></i>keurders (vers, nooit de maker)</span>
+  <span><i style="background:#7b5ea7"></i>Astra (GPT-6.3, buitenstem)</span>
+  <span><i style="background:#555"></i>scripts</span>
+</div>
+
+<div class="rij">
+  <div class="kaart phuong">
+    <h2>Phuong</h2>
+    <div class="wie">eigenaar van het kanaal</div>
+    <ul>
+      <li>Het vaste format, de huisstijl en elke rij in besluiten-stijl</li>
+      <li>Neemt zelf de vraag van de signature op</li>
+      <li>Geeft ja op geld, nieuwe regels en alles wat naar buiten gaat</li>
+      <li>Uploadt en zet publiek</li>
+      <li>Ziet alleen bewegend beeld, liefst één keer de eindversie</li>
+    </ul>
+  </div>
+  <div class="kaart phuong">
+    <h2>Sander</h2>
+    <div class="wie">beslisser voor zijn eigen shorts (UBO)</div>
+    <ul>
+      <li>Geeft een staande go per fase: "werk door tot er een film is"</li>
+      <li>Kijkt en luistert, zijn opmerkingen gaan letterlijk naar menselijke-punten</li>
+      <li>Doel 18 dec: "in 1x een goed filmpje", over 5 tot 10 shorts naar zo weinig mogelijk feedbackrondes</li>
+    </ul>
+  </div>
+</div>
+<div class="lijn"></div>
+<div class="rij">
+  <div class="kaart hoofd">
+    <h2>Coördinator</h2>
+    <div class="wie">het venster van de short, één per video</div>
+    <ul>
+      <li>Houdt stand-&lt;short&gt;.md bij en de eigen regel in de handoff</li>
+      <li>Start de stappen en de workflows, geeft rapporten ongewijzigd door</li>
+      <li>Legt elk besluit meteen vast in besluiten-stijl en voert het overal door</li>
+      <li>Let op vastgelopen agents (geen rapport na 30 minuten: één herstart, dan stoppen)</li>
+      <li>Geeft de film aan de beslisser, met m:ss en genummerde vragen</li>
+      <li>Schrijft geen script, plan of code en keurt niet</li>
+    </ul>
+  </div>
+</div>
+<div class="lijn"></div>
+<div class="breed"></div>
+
+<div class="rij" style="margin-top:0">
+  <div style="flex:1;max-width:340px"><div class="lijn"></div>
+    <div class="kaart prod">
+      <h2>Fase 1 · op papier</h2>
+      <div class="wie">stap 1 tot 9a van de shorts-keten</div>
+      <ul>
+        <li>Bouwbrief met het vaste format als §1, aha-moment in één zin</li>
+        <li>Research en nieuwshaak, clips met echte stemmen</li>
+        <li>Script, humanizer, leektest, jury, feitencheck</li>
+        <li>Stem (Victoria, één take), beeldplan per zin</li>
+        <li>Elke keuze tussen opties gaat naar de raad</li>
+      </ul>
+    </div>
+  </div>
+  <div style="flex:1;max-width:340px"><div class="lijn"></div>
+    <div class="kaart prod">
+      <h2>Fase 2 · bouwronde</h2>
+      <div class="wie">workflow shorts-bouwronde</div>
+      <ul>
+        <li>Plan, plankeuring, bouw 480p</li>
+        <li>Keurpanel parallel, één fixronde, herkeuring</li>
+        <li>Pixelpolitie beslist: VRIJGEGEVEN of GESTOPT</li>
+        <li>Stopt en meldt in plaats van eindeloos door te gaan</li>
+      </ul>
+    </div>
+  </div>
+  <div style="flex:1;max-width:340px"><div class="lijn"></div>
+    <div class="kaart prod">
+      <h2>Fase 3 · af en online</h2>
+      <div class="wie">stap 13 tot 15</div>
+      <ul>
+        <li>Beslisser kijkt (QuickTime, 480p met geluid)</li>
+        <li>1080-render, korte critic alleen op de gewijzigde plekken</li>
+        <li>Telefoontest, manga-thumbnail, uploadbestand</li>
+        <li>Na 48 uur en 7 dagen: scorekaart en kanaalexperiment</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="blok">
+  <h3>Fase 1 · de ploeg op papier</h3>
+  <p class="uitleg">Elke maker krijgt een verse keurder. Wat hier al fout is, kost in fase 2 een hele bouwronde.</p>
+  <div class="rij">
+    <div class="kaart agent prod">
+      <h2>Schrijver</h2>
+      <div class="wie">writer-agent, schrijverstafel één keer per short</div>
+      <ul>
+        <li>Script volgens de brief, vertelstijl voor Victoria</li>
+        <li>Humanizer-pass na elke schrijfronde</li>
+        <li>Geen feit buiten de research</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>Leektester</h2>
+      <div class="wie">vers per versie</div>
+      <ul>
+        <li>"Snap ik" of "snap ik nog niet"</li>
+        <li>Noemt de zwakste plek</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>Kijkersjury</h2>
+      <div class="wie">3 verse juryleden + Astra als J4</div>
+      <ul>
+        <li>Leek, Moonshots-fan, snelle scroller</li>
+        <li>Go bij gemiddeld 6,0 en geen score onder 5, max 3 rondes</li>
+        <li>Aha-poort: elk jurylid noemt de aha uit de brief</li>
+        <li>Krijgt bewust geen besluitenlog</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>Feitencheckers</h2>
+      <div class="wie">vers, op research, script en later op beeld</div>
+      <ul>
+        <li>Elk getal, citaat en naam tegen de bron</li>
+        <li>Correcties uit de brontekst, nooit uit de samenvatting</li>
+        <li>Niets in beeld zolang het "niet helder" is</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>De raad</h2>
+      <div class="wie">workflow shorts-raad</div>
+      <ul>
+        <li>Kijker, showrunner en scepticus (blind) plus Astra</li>
+        <li>Lezen wél besluiten-stijl</li>
+        <li>Eens: besloten. Oneens: verse scheidsrechter</li>
+        <li>Voor onderwerp, opening, verhaallijn, scriptvarianten</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="blok">
+  <h3>Fase 2 · makers van de bouwronde</h3>
+  <p class="uitleg">De regisseur bepaalt wát er in beeld komt, de bouwer hóé. Niemand keurt zijn eigen werk.</p>
+  <div class="rij">
+    <div class="kaart agent prod">
+      <h2>Regisseur</h2>
+      <div class="wie">agent shorts-regisseur</div>
+      <ul>
+        <li>Gevoelsregel en drie momenten: ongemak, aha, het ene beeld</li>
+        <li>Beeld- en geluidsplan per zin, camera met een doel</li>
+        <li>Max vier effecten, echt geld vol, voorgesteld geld omlijnd</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>Plankeurder</h2>
+      <div class="wie">vers, vóór de bouw</div>
+      <ul>
+        <li>Plan tegen scènekaart, regels en format</li>
+        <li>Twee keer fout op hetzelfde punt: stop, keuze voor de beslisser</li>
+      </ul>
+    </div>
+    <div class="kaart agent prod pauze">
+      <h2>Motion director <span class="tag">los</span></h2>
+      <div class="wie">agent shorts-motion</div>
+      <ul>
+        <li>Hoe het beweegt: volgorde van aandacht, GSAP-eases, overgangen</li>
+        <li>Bestaat sinds 18 dec, zit nog niet in de workflow</li>
+      </ul>
+    </div>
+    <div class="kaart agent prod">
+      <h2>Bouwer</h2>
+      <div class="wie">agent shorts-bouwer</div>
+      <ul>
+        <li>Stem, clips, film en mix, strikt volgens het plan</li>
+        <li>Draait de poort en alle meetbare checks, tegelijk waar het kan</li>
+        <li>Rendert met 4 workers (39 s in plaats van 2 min)</li>
+        <li>Stille export per uitlegkaart</li>
+        <li>Wijzigt het plan nooit, keurt nooit zelf</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="blok">
+  <h3>Het keurpanel</h3>
+  <p class="uitleg">Vers bij elke render, parallel, twee keer per ronde (na de bouw en na de fix). Elk punt is "echt" (kijker leest het verkeerd, harde regel, feit) of "notitie". Alleen echte punten blokkeren.</p>
+  <div class="rij">
+    <div class="kaart agent keur">
+      <h2>Critic</h2>
+      <div class="wie">skill/critic.md</div>
+      <ul>
+        <li>Kijkt als kijker, tegen plan, regels en referenties</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>Feiten- en tekstchecker</h2>
+      <ul>
+        <li>Elke tekst in beeld, elke ondertitel, credits</li>
+        <li>Voorwaarden van eerdere checks</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>Oogopslag</h2>
+      <div class="wie">agent shorts-oogopslag</div>
+      <ul>
+        <li>De kijker op de bank met 20% aandacht</li>
+        <li>9 van 10 frames in één keer begrepen</li>
+        <li>Mag 3 seconden missen en toch volgen</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>Vergelijker</h2>
+      <div class="wie">agent shorts-vergelijker</div>
+      <ul>
+        <li>Nieuw naast de laatst getoonde versie, rij voor rij</li>
+        <li>Elk terugkerend object op volle grootte</li>
+        <li>Bewijst elke menselijke opmerking gesloten</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>Stiltetest <span class="tag">per 6 kaarten</span></h2>
+      <div class="wie">agent shorts-stiltetest, sinds 19 dec in groepjes</div>
+      <ul>
+        <li>Blind, zonder geluid en ondertitels, eerst alle kaarten blind</li>
+        <li>Leest de kaart zijn eigen planrijen?</li>
+        <li>Herkeuring: alleen kaarten waarvan het beeld veranderde</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>Retentie</h2>
+      <div class="wie">agent shorts-retentie, alleen na de eerste bouw</div>
+      <ul>
+        <li>Sceptische kijker die elk moment kan swipen</li>
+        <li>Aandachtscurve, de 10 seconden die eruit kunnen</li>
+      </ul>
+    </div>
+    <div class="kaart agent astra">
+      <h2>Luistercheck</h2>
+      <div class="wie">Astra hoort de mix in delen van 30 s</div>
+      <ul>
+        <li>Een oor, geen oordeel: elk punt eerst bevestigen met transcriptie of energie</li>
+        <li>Herkeuring: alleen als het geluid echt veranderde (md5 van het geluidsspoor)</li>
+      </ul>
+    </div>
+    <div class="kaart agent astra">
+      <h2>Astra-oogopslag <span class="tag">signaal</span></h2>
+      <ul>
+        <li>Tweede oogopslagtest, blokkeert niets</li>
+        <li>Loopt mee, de ronde wacht er niet op</li>
+        <li>Pas een poort na ijking op 3 goedgekeurde shorts (Starmind scoorde 5 van 27)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="blok">
+  <h3>Eindpoort</h3>
+  <div class="rij">
+    <div class="kaart keur" style="max-width:560px">
+      <h2>Pixelpolitie</h2>
+      <div class="wie">agent shorts-pixelpolitie, vers, de laatste rechter</div>
+      <ul>
+        <li>Niets gaat naar Sander of Phuong zonder VRIJGEGEVEN</li>
+        <li>Draait de meters zelf, vertrouwt geen bouwrapport</li>
+        <li>Acht cijfers (asset, beweging, fysica, overgangen, hiërarchie, timing, mobiel, geluid): elk minstens 8, geen compensatie</li>
+        <li>Niets slechter dan de laatst getoonde versie, elke menselijke opmerking bewezen gesloten</li>
+        <li>Weegt de echte punten die de keurders nog noemen zelf</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="blok">
+  <h3>Vangrails (scripts, geen mensen)</h3>
+  <div class="rij">
+    <div class="kaart tool agent">
+      <h2>poort.py short</h2>
+      <ul>
+        <li>Stilstand, beeld vóór woord, citaten, smaak, droogmeter</li>
+        <li>Opschaling en filters, schokmeter (verplicht sinds 18 dec)</li>
+        <li>Hook: geen eigen render open of online zonder groen rapport</li>
+      </ul>
+    </div>
+    <div class="kaart tool agent">
+      <h2>stemcheck.py</h2>
+      <ul>
+        <li>Eén stem door de hele film: niveau, toonhoogte, stemafdruk</li>
+        <li>FAIL: zin opnieuw opnemen, nooit oplappen</li>
+      </ul>
+    </div>
+    <div class="kaart tool agent">
+      <h2>Overige meters</h2>
+      <ul>
+        <li>check-labels (geen label op een gezicht)</li>
+        <li>L140-grep (geen half venster met blur)</li>
+        <li>blackdetect, loudness -14 LUFS, Whisper tegen het script</li>
+      </ul>
+    </div>
+    <div class="kaart tool agent">
+      <h2>Twee lijsten</h2>
+      <ul>
+        <li>besluiten-stijl.md: elk besluit van Phuong, bindend</li>
+        <li>menselijke-punten-&lt;short&gt;.md: elke opmerking letterlijk, nooit wissen</li>
+      </ul>
+    </div>
+    <div class="kaart tool agent">
+      <h2>Opruimen</h2>
+      <ul>
+        <li>Bij elke sessie en na elke render, onder 40 GB vrij</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="blok">
+  <h3>Eén bouwronde, gemeten op UBO v13 en v14</h3>
+  <p class="uitleg">Tijden uit de bestandstijden van de rapporten, 19 december. Toen ongeveer 48 agents per ronde, waarvan 34 stiltetests. Sinds 19 dec: ongeveer 20 agents, en de ronde wacht niet meer op Astra.</p>
+  <div class="stroom">
+    <div class="stap"><b>Bouw</b><span>ca. 35 min</span></div><div class="pijl">→</div>
+    <div class="stap"><b>Keurpanel</b><span>10-12 min, Astra 10-25 min later</span></div><div class="pijl">→</div>
+    <div class="stap"><b>Fix</b><span>ca. 35 min</span></div><div class="pijl">→</div>
+    <div class="stap"><b>Herkeuring</b><span>8-10 min, Astra 10-25 min later</span></div><div class="pijl">→</div>
+    <div class="stap"><b>Pixelpolitie</b><span>alleen als alles groen is</span></div><div class="pijl">=</div>
+    <div class="stap" style="background:#fffbea"><b>ca. 1 uur 40</b><span>per ronde</span></div>
+  </div>
+</div>
+
+<div class="noot">
+  <h3>Vaste afspraken</h3>
+  <ul>
+    <li><b>Verse ogen:</b> de maker keurt nooit zijn eigen werk; elke keurder is nieuw en leest geen andere rapporten.</li>
+    <li><b>Alleen echte fouten blokkeren</b> (Sander 19 dec, "1. ja"): een kijker leest het verkeerd, een harde regel of menselijke opmerking is gebroken, of een feit klopt niet. Smaak is een notitie.</li>
+    <li><b>Tweede keer dezelfde fout is een keuze, geen fix:</b> de workflow stopt en de beslisser kiest.</li>
+    <li><b>De pixelpolitie is de laatste rechter;</b> Astra-oogopslag is een signaal tot hij geijkt is.</li>
+    <li><b>Geen geld zonder ja:</b> stemopnames met het aantal tekens erbij, credits met de prijs.</li>
+    <li><b>Het format en besluiten-stijl gaan voor alles;</b> jury, critic en raad mogen voorstellen, nooit Phuong overrulen.</li>
+  </ul>
+</div>
+</body>
+</html>
