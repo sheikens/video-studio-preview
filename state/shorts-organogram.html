@@ -116,7 +116,7 @@
       <h2>Fase 2 · bouwronde</h2>
       <div class="wie">workflow shorts-bouwronde</div>
       <ul>
-        <li>Plan, plankeuring, bouw 480p</li>
+        <li>Plan, plankeuring, bewegingsplan, bouw 480p</li>
         <li>Keurpanel parallel, één fixronde, herkeuring</li>
         <li>Pixelpolitie beslist: VRIJGEGEVEN of GESTOPT</li>
         <li>Stopt en meldt in plaats van eindeloos door te gaan</li>
@@ -211,19 +211,21 @@
         <li>Twee keer fout op hetzelfde punt: stop, keuze voor de beslisser</li>
       </ul>
     </div>
-    <div class="kaart agent prod pauze">
-      <h2>Motion director <span class="tag">los</span></h2>
-      <div class="wie">agent shorts-motion</div>
+    <div class="kaart agent prod">
+      <h2>Motion director</h2>
+      <div class="wie">agent shorts-motion, vóór elke bouw</div>
       <ul>
         <li>Hoe het beweegt: volgorde van aandacht, GSAP-eases, overgangen</li>
-        <li>Bestaat sinds 18 dec, zit nog niet in de workflow</li>
+        <li>Schrijft een bewegingsplan voor elke scène in het plan</li>
+        <li>Bij echte bewegingsfouten: eerst de gecorrigeerde beweging, dan pas de fix</li>
+        <li>In de workflow sinds 19 dec (Sander: "ik zie veel verbetering")</li>
       </ul>
     </div>
     <div class="kaart agent prod">
       <h2>Bouwer</h2>
       <div class="wie">agent shorts-bouwer</div>
       <ul>
-        <li>Stem, clips, film en mix, strikt volgens het plan</li>
+        <li>Stem, clips, film en mix, strikt volgens het plan en het bewegingsplan</li>
         <li>Draait de poort en alle meetbare checks, tegelijk waar het kan</li>
         <li>Rendert met 4 workers (39 s in plaats van 2 min)</li>
         <li>Stille export per uitlegkaart</li>
@@ -267,6 +269,15 @@
         <li>Nieuw naast de laatst getoonde versie, rij voor rij</li>
         <li>Elk terugkerend object op volle grootte</li>
         <li>Bewijst elke menselijke opmerking gesloten</li>
+      </ul>
+    </div>
+    <div class="kaart agent keur">
+      <h2>Motion QA</h2>
+      <div class="wie">vers, nooit de motion director</div>
+      <ul>
+        <li>Elk frame van elke sleutelbeweging, op halve snelheid</li>
+        <li>Tegen het bewegingsplan: haperen, ploppen, tegelijk starten</li>
+        <li>Schokmeter en opschalingsmeter</li>
       </ul>
     </div>
     <div class="kaart agent keur">
